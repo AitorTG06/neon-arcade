@@ -1,0 +1,327 @@
+/* =================================================================== */
+/* ESTILS GENERALS CYBERPUNK / NEÓN                                    */
+/* =================================================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #090a0f;
+    color: #e2e8f0;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* CAPÇALERA FUTURISTA */
+header {
+    background: linear-gradient(180deg, #131629 0%, #090a0f 100%);
+    text-align: center;
+    padding-top: 25px;
+    border-bottom: 2px solid #00f3ff;
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
+}
+
+.etiqueta-sistema {
+    color: #ff007f;
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.capcalera-hud h1 {
+    margin: 5px 0;
+    font-size: 38px;
+    color: #00f3ff;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.7);
+    letter-spacing: 3px;
+}
+
+.capcalera-hud p {
+    margin: 5px 0 20px 0;
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* MENÚ DE NAVEGACIÓ AMB FLEXBOX */
+.menu-navegacio {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px;
+    background-color: #0f1221;
+}
+
+.menu-navegacio a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.menu-navegacio a:hover,
+.menu-navegacio a.actiu {
+    color: #00f3ff;
+    border-color: #00f3ff;
+    background-color: rgba(0, 243, 255, 0.1);
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.3);
+}
+
+/* DISTRIBUCIÓ PRINCIPAL (MAIN + ASIDE AMB FLEXBOX) */
+.contenidor-principal {
+    max-width: 1120px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+main {
+    flex: 3;
+}
+
+main.amplada-completa {
+    flex: 1;
+}
+
+aside {
+    flex: 1;
+}
+
+/* TARGETES HUD AMB BORDES NEÓ */
+.caixa-neo {
+    background-color: #111424;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+    border-left: 4px solid #00f3ff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    margin-bottom: 25px;
+}
+
+.caixa-neo.vora-magenta {
+    border-left-color: #ff007f;
+}
+
+h2 {
+    color: #00f3ff;
+    margin-top: 0;
+}
+
+h3 {
+    color: #ff007f;
+    margin-top: 0;
+}
+
+.separador-neo {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(90deg, #00f3ff, transparent);
+    margin: 20px 0;
+}
+
+.imatge-neo {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 15px;
+    border: 1px solid #00f3ff;
+}
+
+.llista-hud {
+    padding-left: 18px;
+}
+
+.llista-hud li {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.llista-enllacos a {
+    color: #00f3ff;
+    text-decoration: none;
+}
+
+.llista-enllacos a:hover {
+    text-decoration: underline;
+}
+
+/* TAULA DE TARIFES */
+.taula-neo {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.taula-neo th, .taula-neo td {
+    border: 1px solid #2d3748;
+    padding: 12px;
+    text-align: left;
+}
+
+.taula-neo th {
+    background-color: #1a1f38;
+    color: #00f3ff;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.taula-neo tr:hover {
+    background-color: rgba(0, 243, 255, 0.05);
+}
+
+/* VÍDEO RESPONSIVE */
+.contenidor-video iframe {
+    max-width: 100%;
+    border: 1px solid #ff007f;
+    border-radius: 6px;
+}
+
+/* FORMULARI DE RESERVA */
+.formulari-neo label {
+    display: block;
+    font-weight: bold;
+    color: #00f3ff;
+    margin-bottom: 5px;
+}
+
+.formulari-neo input[type="text"],
+.formulari-neo input[type="email"],
+.formulari-neo select,
+.formulari-neo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #334155;
+    border-radius: 5px;
+    background-color: #090a0f;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.formulari-neo input:focus,
+.formulari-neo select:focus,
+.formulari-neo textarea:focus {
+    outline: none;
+    border-color: #ff007f;
+    box-shadow: 0 0 8px rgba(255, 0, 127, 0.4);
+}
+
+.casella-lopd {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.casella-lopd label {
+    color: #cbd5e1;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.casella-lopd a {
+    color: #00f3ff;
+}
+
+.boto-neo {
+    background-color: #ff007f;
+    color: #ffffff;
+    border: none;
+    padding: 12px 26px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    box-shadow: 0 0 12px rgba(255, 0, 127, 0.5);
+    transition: all 0.3s;
+}
+
+.boto-neo:hover {
+    background-color: #00f3ff;
+    color: #090a0f;
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.7);
+}
+
+/* BANNER DE COOKIES (LOPD) */
+.banner-cookies {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #131629;
+    border-top: 2px solid #ff007f;
+    color: #ffffff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.banner-cookies a {
+    color: #00f3ff;
+}
+
+.banner-cookies button {
+    background-color: #00f3ff;
+    color: #090a0f;
+    border: none;
+    padding: 8px 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* PEU DE PÀGINA */
+footer {
+    background-color: #0f1221;
+    border-top: 1px solid #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #ff007f;
+    text-decoration: none;
+}
+
+/* =================================================================== */
+/* PROPIETAT RESPONSIVE (3 MIDES: ESCRIPTORI, TAULETA I SMARTPHONE)    */
+/* =================================================================== */
+/* 1. Mida Tauleta (fins a 900px) */
+@media (max-width: 900px) {
+    .contenidor-principal {
+        flex-direction: column;
+    }
+
+    main, aside {
+        width: 100%;
+    }
+}
+
+/* 2. Mida Smartphone (fins a 600px) */
+@media (max-width: 600px) {
+    .menu-navegacio {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .capcalera-hud h1 {
+        font-size: 28px;
+    }
+
+    .banner-cookies {
+        flex-direction: column;
+        text-align: center;
+    }
+}
